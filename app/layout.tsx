@@ -74,6 +74,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  icons: {
+    icon: "/favicon2.png",
+  },
   verification: {
     google: "your-google-verification-code",
     yandex: "your-yandex-verification-code",

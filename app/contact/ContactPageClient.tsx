@@ -98,7 +98,7 @@ export function ContactPageClient() {
       contact: "support@hinfinitys.com",
       availability: "24/7 Response",
       action: "Send Email",
-      href: "mailto:hello@hinfinity.com",
+      href: "mailto:support@hinfinitys.com",
       gradient: "from-green-500 to-emerald-600",
       hoverColor: "hover:bg-green-50 hover:border-green-200",
     },
@@ -120,7 +120,7 @@ export function ContactPageClient() {
   contact: "30-minute free consultation",
   availability: "Flexible scheduling",
   action: "Book Meeting",
-  href: "https://calendly.com/contact-hinfinitys/30min",
+  href: "https://calendly.com/contact-hinfinitysolutions",
   
   gradient: "from-orange-500 to-red-600",
   hoverColor: "hover:bg-orange-50 hover:border-orange-200",
@@ -132,16 +132,16 @@ export function ContactPageClient() {
 
   const officeLocations = [
     {
-      city: "Hyderabad Main",
+      city: "Registered",
       address: "4th Floor, Unit No 405-411, Bizness Square, HNO.1-98/3/5/23 to 27, Jubliee Enclave, SY Nos 66&67, Madhapur, Serlingampally Mandal",
       zipCode: "Telangana, IN 500081",
       phone: "+91 99482 02114",
-      email: "connect@hinfinitys.com",
+      email: "info@hinfinitys.com",
       timezone: "IST (UTC+5:30)",
       image: "/main-office.png?height=200&width=300&text=Hyderabad+Office",
     },
     {
-      city: "Hyderabad Corporate ",
+      city: "Corporate ",
       address: "Hinfinity Solutions Pvt Ltd, Manjeera Trinity Corporate, Survey No 1050, Unit No 810 & 811, Kukatpally, Hyderabad",
       zipCode: "Telangana, IN 500072",
       phone: "040-66405051",
@@ -155,8 +155,8 @@ export function ContactPageClient() {
       zipCode: "UK, TW182QF",
       phone: "+44 7777 196368",
       email: "sales@hinfinitys.com",
-      timezone: "IST (2:00 PM — 11:00 PM)",
-      image: "/corporate-office.jpg?height=200&width=300&text=Austin+Office",
+      timezone: "GMT(UTC +0)",
+      image: "/ukoffice.png?height=200&width=300&text=Austin+Office",
     },
   ]
 
@@ -257,7 +257,7 @@ export function ContactPageClient() {
                   className="text-white border-white/30 hover:bg-white/10 bg-transparent backdrop-blur-sm hover:scale-105 transition-all duration-300"
                   asChild
                 >
-                  <Link href="+91-9888 9333 17">
+                  <Link href="https://support.hinfinitys.com/">
                     <Phone className="mr-2 h-4 w-4" />
                     Call Now
                   </Link>

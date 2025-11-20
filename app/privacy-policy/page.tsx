@@ -34,7 +34,11 @@ export default function PrivacyPolicyPage() {
               Your privacy is important to us. This policy explains how we collect, use, and protect your personal
               information.
             </p>
-            <div className="text-sm text-gray-500">Last updated: January 1, 2024</div>
+            <div className="text-sm text-gray-500">Last updated: {new Date().toLocaleDateString("en-US", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  })}</div>
           </div>
         </div>
       </section>
@@ -441,13 +445,11 @@ export default function PrivacyPolicyPage() {
     </p>
     <p>
       <strong>Phone:</strong>{' '}
-      <a href="tel:+919888933317" className="text-blue-600 hover:underline">
-        +91-9888 9333 17
+      <a href="tel:040-66405051" className="text-blue-600 hover:underline">
+        040-66405051
       </a>
     </p>
-    <p>
-      <strong>Address:</strong> 4th Floor, Unit No 405-411, Bizness Square, Jubliee Enclave, Madhapur, Hyderabad, IN-500081
-    </p>
+    
     <p>
       <strong>Data Protection Officer:</strong>{' '}
       <a href="mailto:connect@hinfinitys.com" className="text-blue-600 hover:underline">

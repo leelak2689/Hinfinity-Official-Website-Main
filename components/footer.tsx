@@ -300,7 +300,7 @@ export function Footer() {
               <Button
                 size="sm"
                 className="bg-green-600 hover:bg-green-700 text-white shadow-lg hover-lift"
-                onClick={handleSupportClick}
+                onClick={() => window.open("https://support.hinfinitys.com", "_blank", "noopener,noreferrer")}
               >
                 <ExternalLink className="h-3 w-3 mr-2" />
                 Get Support

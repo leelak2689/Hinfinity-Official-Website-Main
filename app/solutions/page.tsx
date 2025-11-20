@@ -914,7 +914,7 @@ export default function SolutionsPage() {
   className="text-white border-white/30 hover:bg-white/10 bg-transparent backdrop-blur-sm hover:scale-105 transition-all duration-300 hover:text-white"
   asChild
 >
-  <Link href="https://calendly.com/contact-hinfinitys/30min" target="_blank" rel="noopener noreferrer">
+  <Link href="https://calendly.com/contact-hinfinitysolutions" target="_blank" rel="noopener noreferrer">
     Schedule Industry Consultation <ArrowRight className="ml-2 h-4 w-4" />
   </Link>
 </Button>

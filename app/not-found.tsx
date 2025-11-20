@@ -168,8 +168,8 @@ export default function NotFound() {
                 <Phone className="h-6 w-6 text-green-600" />
               </div>
               <h4 className="font-semibold text-gray-900 mb-2">Call Us</h4>
-              <a href="tel:+919888933317" className="text-green-600 hover:text-green-800 transition-colors text-sm">
-                +91-9888 9333 17
+              <a href="tel:040-66405051" className="text-green-600 hover:text-green-800 transition-colors text-sm">
+                040-66405051
               </a>
             </div>
 
@@ -178,7 +178,7 @@ export default function NotFound() {
                 <Clock className="h-6 w-6 text-purple-600" />
               </div>
               <h4 className="font-semibold text-gray-900 mb-2">Business Hours</h4>
-              <p className="text-gray-600 text-sm">Mon-Fri: 8AM-11PM IST</p>
+              <p className="text-gray-600 text-sm">Mon-Fri: 8AM-8PM IST</p>
             </div>
           </div>
         </div>

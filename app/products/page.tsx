@@ -256,7 +256,7 @@ export default function ProductsPage() {
     },
     {
       name: "Microsoft",
-      logo: "/microsoft-azure.png?height=60&width=120&text=Microsoft",
+      logo: "/azure2.jpg?height=60&width=120&text=Microsoft",
       category: "Technology Partner",
     },
     {
@@ -328,7 +328,7 @@ export default function ProductsPage() {
   asChild
 >
   <a
-    href="https://www.hyslate.com"
+    href="https://www.slateai.dev/"
     target="_blank"
     rel="noopener noreferrer"
   >
@@ -343,7 +343,7 @@ export default function ProductsPage() {
   asChild
 >
   <a
-    href="https://calendly.com/contact-hinfinitys/30min"
+    href="https://calendly.com/contact-hinfinitysolutions"
     target="_blank"
     rel="noopener noreferrer"
   >
@@ -688,7 +688,7 @@ export default function ProductsPage() {
   asChild
 >
   <a
-    href="https://calendly.com/contact-hinfinitys/30min"
+    href="https://calendly.com/contact-hinfinitysolutions"
     target="_blank"
     rel="noopener noreferrer"
   >

@@ -126,7 +126,7 @@ export function Header() {
             <div className="flex items-center space-x-3 ml-8">
               <Button
                 className="bg-green-600 hover:bg-green-700 text-white shadow-lg hover-lift text-sm px-4 py-2 hover:scale-105 transition-transform"
-                onClick={handleSupportClick}
+                onClick={() => window.open("https://support.hinfinitys.com", "_blank", "noopener,noreferrer")}
               >
                 <ExternalLink className="h-4 w-4 mr-2" />
                 Get Support

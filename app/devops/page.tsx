@@ -772,7 +772,7 @@ export default function DevOpsPage() {
   asChild
 >
   <a
-    href="https://calendly.com/contact-hinfinitys/30min"
+    href="https://calendly.com/contact-hinfinitysolutions"
     target="_blank"
     rel="noopener noreferrer"
   >

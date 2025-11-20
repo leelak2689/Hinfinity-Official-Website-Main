@@ -276,7 +276,7 @@ export default function AboutPage() {
 
 
   const trustedPartners = [
-    { name: "Microsoft", logo: "/microsoft-azure.png?height=60&width=120&text=Microsoft" },
+    { name: "Microsoft", logo: "/azure2.jpg?height=60&width=120&text=Microsoft" },
     { name: "AWS", logo: "/aws.png?height=60&width=120&text=AWS" },
     { name: "Google Cloud", logo: "/google-cloud.png?height=60&width=120&text=Google+Cloud" },
     { name: "Slack", logo: "/slack.png?height=60&width=120&text=Salesforce" },
