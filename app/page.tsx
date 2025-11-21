@@ -386,7 +386,7 @@ export default function HomePage() {
     },
     {
       name: "Microsoft",
-      logo: "/azure2.jpg?height=60&width=120&text=Microsoft",
+      logo: "/microsoft-azure.jpg?height=60&width=120&text=Microsoft",
       category: "Technology Partner",
     },
     {
@@ -500,7 +500,7 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-            <div className="relative animate-slide-in-right">
+            <div className="relative animate-slide-in-right w-fit">
               <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-2xl blur-2xl"></div>
               <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
                 <Image
@@ -726,7 +726,7 @@ export default function HomePage() {
 
               </div>
             </div>
-            <div className="animate-slide-in-right">
+            <div className="animate-slide-in-right w-fit">
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-2xl blur-2xl"></div>
                 <div className="relative bg-white rounded-2xl p-8 border border-gray-200 shadow-xl">
@@ -739,14 +739,14 @@ export default function HomePage() {
                   />
 
                   {/* Platform Stats Overlay */}
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg">
+                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg hover:scale-110 transition-transform">
                     <div className="text-center">
                       <div className="text-2xl font-bold text-blue-600">10x</div>
                       <div className="text-xs text-gray-600">Faster Development</div>
                     </div>
                   </div>
 
-                  <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg">
+                  <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg hover:scale-110 transition-transform">
                     <div className="text-center">
                       <div className="text-2xl font-bold text-green-600">80%</div>
                       <div className="text-xs text-gray-600">Cost Reduction</div>
@@ -763,7 +763,7 @@ export default function HomePage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="animate-slide-in-left">
+            <div className="animate-slide-in-left w-fit">
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 to-teal-400/20 rounded-2xl blur-2xl"></div>
                 <div className="relative bg-white rounded-2xl p-8 border border-gray-200 shadow-xl">
@@ -776,14 +776,14 @@ export default function HomePage() {
                   />
 
                   {/* DevOps Metrics Overlay */}
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg">
+                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg hover:scale-110 transition-transform">
                     <div className="text-center">
                       <div className="text-2xl font-bold text-green-600">99.9%</div>
                       <div className="text-xs text-gray-600">Uptime SLA</div>
                     </div>
                   </div>
 
-                  <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg">
+                  <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg hover:scale-110 transition-transform">
                     <div className="text-center">
                       <div className="text-2xl font-bold text-blue-600">90%</div>
                       <div className="text-xs text-gray-600">Faster Deployments</div>

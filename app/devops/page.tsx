@@ -166,7 +166,7 @@ export default function DevOpsPage() {
       category: "Cloud Platforms",
       tools: [
         { name: "AWS", logo: "/aws.png?height=80&width=80&text=AWS", description: "Amazon Web Services" },
-        { name: "Azure", logo: "/microsoft-azure.png?height=80&width=80&text=Azure", description: "Microsoft Azure" },
+        { name: "Azure", logo: "/microsoft-azure.jpg?height=80&width=80&text=Azure", description: "Microsoft Azure" },
         {
           name: "Google Cloud",
           logo: "/google-cloud.png?height=80&width=80&text=GCP",
@@ -402,7 +402,7 @@ export default function DevOpsPage() {
                 </div>
               </div>
             </div>
-            <div className="relative animate-slide-in-right">
+            <div className="relative animate-slide-in-right w-fit">
               <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-2xl blur-2xl"></div>
               <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
                 <Image

@@ -258,8 +258,8 @@ export function ContactPageClient() {
                   asChild
                 >
                   <Link href="https://support.hinfinitys.com/">
-                    <Phone className="mr-2 h-4 w-4" />
-                    Call Now
+                    <Phone className="mr-2 h-4 w-4 text-white" />
+                    <span className="text-white">Get Support</span>
                   </Link>
                 </Button>
               </div>
@@ -280,7 +280,7 @@ export function ContactPageClient() {
                 </div>
               </div>
             </div>
-            <div className="relative animate-slide-in-right">
+            <div className="relative animate-slide-in-right w-fit">
               <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-2xl blur-2xl"></div>
               <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
                 <Image
@@ -664,6 +664,7 @@ export function ContactPageClient() {
       </section>
 
       {/* Office Locations */}
+      
       <section className="py-20 bg-gradient-to-r from-purple-50 to-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -683,7 +684,7 @@ export function ContactPageClient() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div id="our-location" className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {officeLocations.map((office, index) => (
               <div
                 key={index}

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Shield, Eye, Lock, Users, Globe, Mail } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"; 
 
 export const metadata: Metadata = {
   title: "Privacy Policy - Hinfinity Solutions | Data Protection & Privacy Rights",
@@ -456,6 +457,26 @@ export default function PrivacyPolicyPage() {
         connect@hinfinitys.com
       </a>
     </p>
+
+
+
+
+<p className="flex items-center space-x-2">
+  <strong>Address:</strong>
+  <a
+    href="/contact#our-location"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center text-blue-600 hover:text-blue-800 hover:underline transition-colors duration-200"
+  >
+    <ArrowUpRight className="h-4 w-4 mr-1" />
+    Our Location
+  </a>
+</p>
+
+
+
+
   </div>
 </div>
 

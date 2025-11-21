@@ -256,7 +256,7 @@ export default function ProductsPage() {
     },
     {
       name: "Microsoft",
-      logo: "/azure2.jpg?height=60&width=120&text=Microsoft",
+      logo: "/microsoft-azure.jpg?height=60&width=120&text=Microsoft",
       category: "Technology Partner",
     },
     {
@@ -370,7 +370,7 @@ export default function ProductsPage() {
                 </div>
               </div>
             </div>
-            <div className="relative animate-slide-in-right">
+            <div className="relative animate-slide-in-right w-fit">
               <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-2xl blur-2xl"></div>
               <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
                 <Image

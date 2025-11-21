@@ -36,8 +36,8 @@ export function Footer() {
             {/* Company Info */}
             <div className="lg:col-span-1">
               <Link href="/" className="flex items-center space-x-3 mb-6" onClick={handleLinkClick}>
-                <div className="w-10 h-10 logo-gradient rounded-lg flex items-center justify-center shadow-lg">
-                  <span className="text-white font-bold text-xl">S</span>
+                <div className="w-10 h-10 ">
+                  <span className="text-white font-bold text-xl"><img src="/favicon2.png" alt="" /></span>
                 </div>
                 <div className="flex flex-col items-start">
                   <span className="text-xl font-bold text-white">Hinfinity</span>
@@ -50,7 +50,7 @@ export function Footer() {
               </p>
               <div className="flex space-x-4">
                 <Link
-                  href="https://linkedin.com/company/hinfinity-solutions"
+                  href="https://www.linkedin.com/company/hinfinitysolutionspvtltd/?viewAsMember=true"
                   className="text-gray-400 hover:text-blue-400 transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -58,28 +58,36 @@ export function Footer() {
                   <Linkedin className="h-5 w-5" />
                 </Link>
                 <Link
+    href="https://www.facebook.com/hinfinitys/"
+    className="text-gray-400 hover:text-blue-600 transition-colors"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <Facebook className="h-5 w-5" />
+  </Link>
+                <Link
+  href="https://x.com/hinfinitysol"
+  className="text-gray-400 hover:text-blue-400 transition-colors"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    className="h-5 w-5"
+  >
+    <path d="M18.3 2H22L13.8 11.6L22.8 22H16.6L10.7 14.9L4 22H0L8.8 12.8L0 2H6.4L11.8 8.6L18.3 2Z" />
+  </svg>
+</Link>
+
+                <Link
     href="https://www.instagram.com/hinfinitysolutions/"
     className="text-gray-400 hover:text-pink-500 transition-colors"
     target="_blank"
     rel="noopener noreferrer"
   >
     <Instagram className="h-5 w-5" />
-  </Link>
-                <Link
-                  href="https://twitter.com/hinfinitysolutions"
-                  className="text-gray-400 hover:text-blue-400 transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Twitter className="h-5 w-5" />
-                </Link>
-                <Link
-    href="https://www.facebook.com/hinfinity"
-    className="text-gray-400 hover:text-blue-600 transition-colors"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <Facebook className="h-5 w-5" />
   </Link>
                 
               </div>
@@ -264,10 +272,10 @@ export function Footer() {
                 © {currentYear} Hinfinity Solutions Private Limited. All rights reserved.
               </p>
               <div className="flex items-center space-x-4 text-xs">
-                <Badge variant="secondary" className="bg-green-600/20 text-green-300 border-green-600/30">
+                <Badge variant="secondary" className="bg-green-600/20 text-green-300 border-green-600/30 hover:text-black">
                   DPIIT Startup India
                 </Badge>
-                <Badge variant="secondary" className="bg-blue-600/20 text-blue-300 border-blue-600/30">
+                <Badge variant="secondary" className="bg-blue-600/20 text-blue-300 border-blue-600/30 hover:text-black">
                   Powered by SLATE
                 </Badge>
               </div>

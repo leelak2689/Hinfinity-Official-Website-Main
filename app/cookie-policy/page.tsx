@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Cookie, Settings, Shield, BarChart3, Target, Mail } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"; 
+
 
 export const metadata: Metadata = {
   title: "Cookie Policy - Hinfinity Solutions | How We Use Cookies & Tracking Technologies",
@@ -563,6 +565,18 @@ export default function CookiePolicyPage() {
         admin@hinfinitys.com
       </a>
     </p>
+    <p className="flex items-center space-x-2">
+  <strong>Address:</strong>
+  <a
+    href="/contact#our-location"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center text-blue-600 hover:text-blue-800 hover:underline transition-colors duration-200"
+  >
+    <ArrowUpRight className="h-4 w-4 mr-1" />
+    Our Location
+  </a>
+</p>
   </div>
 </div>
 

@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { FileText, Shield, AlertTriangle, Users, Globe, Mail } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"; 
+
 
 export const metadata: Metadata = {
   title: "Terms of Service - Hinfinity Solutions | Legal Terms & Conditions",
@@ -583,6 +585,18 @@ export default function TermsOfServicePage() {
         040-66405051
       </a>
     </p>
+    <p className="flex items-center space-x-2">
+  <strong>Address:</strong>
+  <a
+    href="/contact#our-location"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center text-blue-600 hover:text-blue-800 hover:underline transition-colors duration-200"
+  >
+    <ArrowUpRight className="h-4 w-4 mr-1" />
+    Our Location
+  </a>
+</p>
     
     <p>
       <strong>Business Hours:</strong> Monday - Friday, 9:00 AM - 6:00 PM IST
