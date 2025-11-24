@@ -59,13 +59,18 @@ export function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 hover-scale" onClick={handleLinkClick}>
-            <div className="w-10 h-10 logo-gradient rounded-lg flex items-center justify-center shadow-lg">
-              <span className="text-white font-bold text-xl">S</span>
-            </div>
-            <div className="flex flex-col items-start">
-              <span className="text-xl font-bold hinfinity-gradient-text">Hinfinity</span>
-              <AnimatedTagline />
-            </div>
+           
+            <div className="flex flex-col items-center">
+  <img
+    src="/hinfinity-logo.jpg"
+    alt="Hinfinity Logo"
+    className="w-44 h-11 object-contain mb-0"
+  />
+  <div className="-mt-3 leading-none">
+    <AnimatedTagline />
+  </div>
+</div>
+
           </Link>
 
           {/* Desktop Navigation */}

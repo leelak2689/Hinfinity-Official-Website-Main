@@ -61,7 +61,7 @@ export default function TermsOfServicePage() {
                   These Terms of Service ("Terms") constitute a legally binding agreement between you ("User," "you," or
                   "your") and Hinfinity Solutions Private Limited ("Company," "we," "us," or "our") regarding your use
                   of our website, services, and products.
-                </p>
+                </p><br />
                 <p>
                   By accessing or using our services, you acknowledge that you have read, understood, and agree to be
                   bound by these Terms. If you do not agree to these Terms, please do not use our services.
@@ -82,31 +82,31 @@ export default function TermsOfServicePage() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="prose prose-gray max-w-none">
-                <p>Hinfinity Solutions provides the following services:</p>
+                <p>Hinfinity Solutions provides the following services:</p><br />
 
                 <h3>SLATE Platform</h3>
                 <ul>
-                  <li>No-code/low-code application development platform</li>
-                  <li>Cloud-based development environment</li>
-                  <li>Application deployment and hosting services</li>
-                  <li>Platform maintenance and support</li>
-                </ul>
+                  <li>• No-code/low-code application development platform</li>
+                  <li>• Cloud-based development environment</li>
+                  <li>• Application deployment and hosting services</li>
+                  <li>• Platform maintenance and support</li>
+                </ul><br />
 
                 <h3>DevOps Consulting</h3>
                 <ul>
-                  <li>Cloud migration and infrastructure setup</li>
-                  <li>CI/CD pipeline implementation</li>
-                  <li>Container orchestration and management</li>
-                  <li>Performance optimization and monitoring</li>
-                </ul>
+                  <li>• Cloud migration and infrastructure setup</li>
+                  <li>• CI/CD pipeline implementation</li>
+                  <li>• Container orchestration and management</li>
+                  <li>• Performance optimization and monitoring</li>
+                </ul><br />
 
                 <h3>Custom Software Development</h3>
                 <ul>
-                  <li>Web and mobile application development</li>
-                  <li>AI/ML solution implementation</li>
-                  <li>System integration and API development</li>
-                  <li>Maintenance and support services</li>
-                </ul>
+                  <li>• Web and mobile application development</li>
+                  <li>• AI/ML solution implementation</li>
+                  <li>• System integration and API development</li>
+                  <li>• Maintenance and support services</li>
+                </ul><br />
 
                 <p>
                   We reserve the right to modify, suspend, or discontinue any aspect of our services at any time, with
@@ -128,25 +128,25 @@ export default function TermsOfServicePage() {
                 <p>
                   To access certain features of our services, you may be required to create an account. When creating an
                   account, you agree to:
-                </p>
+                </p><br />
                 <ul>
-                  <li>Provide accurate, current, and complete information</li>
-                  <li>Maintain and update your information as necessary</li>
-                  <li>Keep your account credentials secure and confidential</li>
-                  <li>Accept responsibility for all activities under your account</li>
-                </ul>
+                  <li>• Provide accurate, current, and complete information</li>
+                  <li>• Maintain and update your information as necessary</li>
+                  <li>• Keep your account credentials secure and confidential</li>
+                  <li>• Accept responsibility for all activities under your account</li>
+                </ul><br />
 
                 <h3>Account Responsibilities</h3>
                 <ul>
-                  <li>You are responsible for maintaining the confidentiality of your account</li>
-                  <li>You must notify us immediately of any unauthorized use</li>
-                  <li>You may not share your account with others</li>
-                  <li>You may not create multiple accounts without permission</li>
-                </ul>
+                  <li>• You are responsible for maintaining the confidentiality of your account</li>
+                  <li>• You must notify us immediately of any unauthorized use</li>
+                  <li>• You may not share your account with others</li>
+                  <li>• You may not create multiple accounts without permission</li>
+                </ul><br />
 
                 <h3>Account Termination</h3>
                 <p>
-                  We reserve the right to suspend or terminate your account at any time for violation of these Terms or
+                  • We reserve the right to suspend or terminate your account at any time for violation of these Terms or
                   for any other reason at our sole discretion.
                 </p>
               </CardContent>
@@ -163,29 +163,29 @@ export default function TermsOfServicePage() {
               <CardContent className="prose prose-gray max-w-none">
                 <h3>Permitted Uses</h3>
                 <p>
-                  You may use our services for lawful business and personal purposes in accordance with these Terms.
-                </p>
+                  • You may use our services for lawful business and personal purposes in accordance with these Terms.
+                </p><br />
 
                 <h3>Prohibited Uses</h3>
-                <p>You agree not to use our services to:</p>
+                <p>• You agree not to use our services to:</p>
                 <ul>
-                  <li>Violate any applicable laws, regulations, or third-party rights</li>
-                  <li>Transmit harmful, offensive, or inappropriate content</li>
-                  <li>Interfere with or disrupt our services or servers</li>
-                  <li>Attempt to gain unauthorized access to our systems</li>
-                  <li>Use our services for competitive intelligence or benchmarking</li>
-                  <li>Reverse engineer, decompile, or disassemble our software</li>
-                  <li>Remove or modify any proprietary notices or labels</li>
-                  <li>Use our services to develop competing products or services</li>
-                </ul>
+                  <li>• Violate any applicable laws, regulations, or third-party rights</li>
+                  <li>• Transmit harmful, offensive, or inappropriate content</li>
+                  <li>• Interfere with or disrupt our services or servers</li>
+                  <li>• Attempt to gain unauthorized access to our systems</li>
+                  <li>• Use our services for competitive intelligence or benchmarking</li>
+                  <li>• Reverse engineer, decompile, or disassemble our software</li>
+                  <li>• Remove or modify any proprietary notices or labels</li>
+                  <li>• Use our services to develop competing products or services</li>
+                </ul><br />
 
                 <h3>Content Standards</h3>
                 <p>Any content you submit or upload must:</p>
                 <ul>
-                  <li>Be accurate and not misleading</li>
-                  <li>Not infringe on intellectual property rights</li>
-                  <li>Not contain malicious code or viruses</li>
-                  <li>Comply with applicable privacy and data protection laws</li>
+                  <li>• Be accurate and not misleading</li>
+                  <li>• Not infringe on intellectual property rights</li>
+                  <li>• Not contain malicious code or viruses</li>
+                  <li>• Comply with applicable privacy and data protection laws</li>
                 </ul>
               </CardContent>
             </Card>
@@ -205,20 +205,20 @@ export default function TermsOfServicePage() {
                   logos, icons, images, audio clips, video clips, data compilations, and software, are the exclusive
                   property of Hinfinity Solutions or its licensors and are protected by copyright, trademark, patent,
                   trade secret, and other intellectual property laws.
-                </p>
+                </p><br />
 
                 <h3>Your Content</h3>
                 <p>
                   You retain ownership of any intellectual property rights in content you submit to our services.
                   However, by submitting content, you grant us a worldwide, non-exclusive, royalty-free license to use,
                   reproduce, modify, and distribute your content solely for the purpose of providing our services.
-                </p>
+                </p><br />
 
                 <h3>Feedback</h3>
                 <p>
                   Any feedback, suggestions, or ideas you provide to us regarding our services become our property, and
                   we may use them without restriction or compensation to you.
-                </p>
+                </p><br />
 
                 <h3>DMCA Compliance</h3>
                 <p>
@@ -241,28 +241,28 @@ export default function TermsOfServicePage() {
                 <p>
                   Certain services may require payment of fees. All fees are stated in the applicable currency and are
                   non-refundable unless otherwise specified in writing.
-                </p>
+                </p><br />
 
                 <h3>Payment Methods</h3>
                 <p>We accept the following payment methods:</p>
                 <ul>
-                  <li>Credit and debit cards</li>
-                  <li>Bank transfers</li>
-                  <li>Digital payment platforms</li>
-                  <li>Other methods as specified in your service agreement</li>
-                </ul>
+                  <li>• Credit and debit cards</li>
+                  <li>• Bank transfers</li>
+                  <li>• Digital payment platforms</li>
+                  <li>• Other methods as specified in your service agreement</li>
+                </ul><br />
 
                 <h3>Billing and Invoicing</h3>
                 <ul>
-                  <li>Fees are billed in advance for subscription services</li>
-                  <li>One-time fees are due upon service completion or as agreed</li>
-                  <li>Invoices are sent electronically unless otherwise requested</li>
-                  <li>Payment is due within 30 days of invoice date unless otherwise specified</li>
-                </ul>
+                  <li>• Fees are billed in advance for subscription services</li>
+                  <li>• One-time fees are due upon service completion or as agreed</li>
+                  <li>• Invoices are sent electronically unless otherwise requested</li>
+                  <li>• Payment is due within 30 days of invoice date unless otherwise specified</li>
+                </ul><br />
 
                 <h3>Late Payments</h3>
                 <p>
-                  Late payments may result in service suspension and additional charges. We reserve the right to charge
+                  • Late payments may result in service suspension and additional charges. We reserve the right to charge
                   interest on overdue amounts at the rate of 1.5% per month or the maximum rate permitted by law,
                   whichever is lower.
                 </p>
@@ -282,16 +282,16 @@ export default function TermsOfServicePage() {
                 <p>
                   We strive to maintain 99.9% uptime for our services, excluding scheduled maintenance windows.
                   Scheduled maintenance will be announced in advance when possible.
-                </p>
+                </p><br />
 
                 <h3>Support</h3>
                 <p>We provide support through the following channels:</p>
                 <ul>
-                  <li>Email support during business hours</li>
-                  <li>Online documentation and knowledge base</li>
-                  <li>Phone support for premium customers</li>
-                  <li>Emergency support for critical issues</li>
-                </ul>
+                  <li>• Email support during business hours</li>
+                  <li>• Online documentation and knowledge base</li>
+                  <li>• Phone support for premium customers</li>
+                  <li>• Emergency support for critical issues</li>
+                </ul><br />
 
                 <h3>Response Times</h3>
                 <ul>
@@ -311,7 +311,7 @@ export default function TermsOfServicePage() {
 
                 <h3>Service Credits</h3>
                 <p>
-                  In the event of service downtime exceeding our SLA commitments, eligible customers may receive service
+                  • In the event of service downtime exceeding our SLA commitments, eligible customers may receive service
                   credits as specified in their service agreement.
                 </p>
               </CardContent>
@@ -330,26 +330,26 @@ export default function TermsOfServicePage() {
                 <p>
                   Your privacy is important to us. Our Privacy Policy explains how we collect, use, and protect your
                   information. By using our services, you also agree to our Privacy Policy.
-                </p>
+                </p><br />
 
                 <h3>Data Security</h3>
                 <p>We implement appropriate security measures to protect your data, including:</p>
                 <ul>
-                  <li>Encryption of data in transit and at rest</li>
-                  <li>Regular security audits and assessments</li>
-                  <li>Access controls and authentication mechanisms</li>
-                  <li>Employee training on data protection</li>
-                </ul>
+                  <li>• Encryption of data in transit and at rest</li>
+                  <li>• Regular security audits and assessments</li>
+                  <li>• Access controls and authentication mechanisms</li>
+                  <li>• Employee training on data protection</li>
+                </ul><br />
 
                 <h3>Data Processing</h3>
                 <p>
-                  We process your data in accordance with applicable data protection laws, including GDPR where
+                  • We process your data in accordance with applicable data protection laws, including GDPR where
                   applicable. You have rights regarding your personal data as outlined in our Privacy Policy.
-                </p>
+                </p><br />
 
                 <h3>Data Retention</h3>
                 <p>
-                  We retain your data only as long as necessary to provide our services and comply with legal
+                  • We retain your data only as long as necessary to provide our services and comply with legal
                   obligations. Data retention periods are specified in our Privacy Policy.
                 </p>
               </CardContent>
@@ -369,21 +369,21 @@ export default function TermsOfServicePage() {
                   We warrant that our services will perform substantially in accordance with our documentation. This
                   warranty is subject to your proper use of the services and does not cover issues arising from misuse,
                   modifications, or third-party integrations.
-                </p>
+                </p><br />
 
                 <h3>Disclaimer of Warranties</h3>
                 <p>
                   EXCEPT AS EXPRESSLY SET FORTH HEREIN, OUR SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT
                   WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF
                   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
-                </p>
+                </p><br />
 
                 <h3>Third-Party Services</h3>
                 <p>
                   Our services may integrate with or rely on third-party services. We do not warrant the performance,
                   availability, or security of third-party services and are not responsible for any issues arising from
                   their use.
-                </p>
+                </p><br />
 
                 <h3>Data Accuracy</h3>
                 <p>
@@ -408,20 +408,20 @@ export default function TermsOfServicePage() {
                   IN NO EVENT SHALL HINFINITY SOLUTIONS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
                   OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER
                   INTANGIBLE LOSSES, RESULTING FROM YOUR USE OF OUR SERVICES.
-                </p>
+                </p><br />
 
                 <h3>Maximum Liability</h3>
                 <p>
                   OUR TOTAL LIABILITY TO YOU FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS OR OUR SERVICES
                   SHALL NOT EXCEED THE AMOUNT YOU PAID TO US FOR THE SERVICES IN THE TWELVE (12) MONTHS PRECEDING THE
                   CLAIM.
-                </p>
+                </p><br />
 
                 <h3>Exceptions</h3>
                 <p>
                   The limitations in this section do not apply to liability for death or personal injury caused by our
                   negligence, fraud, or other liability that cannot be excluded or limited by applicable law.
-                </p>
+                </p><br />
 
                 <h3>Indemnification</h3>
                 <p>
@@ -445,30 +445,30 @@ export default function TermsOfServicePage() {
                 <p>
                   You may terminate your account and stop using our services at any time by contacting us or following
                   the cancellation process outlined in your service agreement.
-                </p>
+                </p><br />
 
                 <h3>Termination by Us</h3>
                 <p>We may terminate or suspend your access to our services immediately, without prior notice, for:</p>
                 <ul>
-                  <li>Violation of these Terms</li>
-                  <li>Non-payment of fees</li>
-                  <li>Suspected fraudulent or illegal activity</li>
-                  <li>Extended periods of inactivity</li>
-                  <li>Any other reason at our sole discretion</li>
-                </ul>
+                  <li>• Violation of these Terms</li>
+                  <li>• Non-payment of fees</li>
+                  <li>• Suspected fraudulent or illegal activity</li>
+                  <li>• Extended periods of inactivity</li>
+                  <li>• Any other reason at our sole discretion</li>
+                </ul><br />
 
                 <h3>Effect of Termination</h3>
                 <p>Upon termination:</p>
                 <ul>
-                  <li>Your right to use our services will cease immediately</li>
-                  <li>We may delete your account and data after a reasonable period</li>
-                  <li>You remain liable for all charges incurred before termination</li>
-                  <li>Provisions that should survive termination will remain in effect</li>
-                </ul>
+                  <li>• Your right to use our services will cease immediately</li>
+                  <li>• We may delete your account and data after a reasonable period</li>
+                  <li>• You remain liable for all charges incurred before termination</li>
+                  <li>• Provisions that should survive termination will remain in effect</li>
+                </ul><br />
 
                 <h3>Data Export</h3>
                 <p>
-                  Upon request and subject to technical feasibility, we will provide you with a copy of your data in a
+                  • Upon request and subject to technical feasibility, we will provide you with a copy of your data in a
                   standard format within 30 days of termination.
                 </p>
               </CardContent>
@@ -487,25 +487,25 @@ export default function TermsOfServicePage() {
                 <p>
                   These Terms shall be governed by and construed in accordance with the laws of India, without regard to
                   its conflict of law provisions.
-                </p>
+                </p><br />
 
                 <h3>Jurisdiction</h3>
                 <p>
                   Any disputes arising out of or relating to these Terms or our services shall be subject to the
                   exclusive jurisdiction of the courts in Hyderabad, India.
-                </p>
+                </p><br />
 
                 <h3>Dispute Resolution</h3>
                 <p>Before pursuing formal legal action, we encourage you to:</p>
                 <ul>
-                  <li>Contact us directly to resolve the issue informally</li>
-                  <li>Participate in good faith negotiations</li>
-                  <li>Consider mediation or arbitration if appropriate</li>
-                </ul>
+                  <li>• Contact us directly to resolve the issue informally</li>
+                  <li>• Participate in good faith negotiations</li>
+                  <li>• Consider mediation or arbitration if appropriate</li>
+                </ul><br />
 
                 <h3>Class Action Waiver</h3>
                 <p>
-                  You agree that any dispute resolution proceedings will be conducted only on an individual basis and
+                  • You agree that any dispute resolution proceedings will be conducted only on an individual basis and
                   not in a class, consolidated, or representative action.
                 </p>
               </CardContent>
@@ -524,31 +524,31 @@ export default function TermsOfServicePage() {
                 <p>
                   These Terms, together with our Privacy Policy and any applicable service agreements, constitute the
                   entire agreement between you and us regarding our services.
-                </p>
+                </p><br />
 
                 <h3>Modifications</h3>
                 <p>
                   We reserve the right to modify these Terms at any time. We will notify you of material changes by
                   posting the updated Terms on our website or sending you an email notification.
-                </p>
+                </p><br />
 
                 <h3>Severability</h3>
                 <p>
                   If any provision of these Terms is found to be unenforceable, the remaining provisions will remain in
                   full force and effect.
-                </p>
+                </p><br />
 
                 <h3>Waiver</h3>
                 <p>
                   Our failure to enforce any provision of these Terms shall not be deemed a waiver of such provision or
                   our right to enforce it in the future.
-                </p>
+                </p><br />
 
                 <h3>Assignment</h3>
                 <p>
                   You may not assign or transfer your rights under these Terms without our prior written consent. We may
                   assign our rights and obligations under these Terms without restriction.
-                </p>
+                </p><br />
 
                 <h3>Force Majeure</h3>
                 <p>

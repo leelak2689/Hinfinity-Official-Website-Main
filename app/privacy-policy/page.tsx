@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
                   ensuring the security of your personal information. This Privacy Policy explains how we collect, use,
                   disclose, and safeguard your information when you visit our website, use our services, or interact
                   with us.
-                </p>
+                </p><br />
                 <p>
                   By accessing or using our services, you agree to the collection and use of information in accordance
                   with this policy. If you do not agree with our policies and practices, please do not use our services.
@@ -83,34 +83,34 @@ export default function PrivacyPolicyPage() {
                 <p>We may collect the following types of personal information:</p>
                 <ul>
                   <li>
-                    <strong>Contact Information:</strong> Name, email address, phone number, mailing address
+                    <strong>• Contact Information:</strong> Name, email address, phone number, mailing address
                   </li>
                   <li>
-                    <strong>Professional Information:</strong> Company name, job title, industry, business requirements
+                    <strong>• Professional Information:</strong> Company name, job title, industry, business requirements
                   </li>
                   <li>
-                    <strong>Account Information:</strong> Username, password, preferences, and settings
+                    <strong>• Account Information:</strong> Username, password, preferences, and settings
                   </li>
                   <li>
-                    <strong>Communication Data:</strong> Messages, feedback, and correspondence with us
+                    <strong>• Communication Data:</strong> Messages, feedback, and correspondence with us
                   </li>
-                </ul>
+                </ul><br />
 
                 <h3>Technical Information</h3>
                 <p>We automatically collect certain technical information when you use our services:</p>
                 <ul>
                   <li>
-                    <strong>Device Information:</strong> IP address, browser type, operating system, device identifiers
+                    <strong>• Device Information:</strong> IP address, browser type, operating system, device identifiers
                   </li>
                   <li>
-                    <strong>Usage Data:</strong> Pages visited, time spent, clicks, navigation patterns
+                    <strong>• Usage Data:</strong> Pages visited, time spent, clicks, navigation patterns
                   </li>
                   <li>
-                    <strong>Cookies and Tracking:</strong> Information collected through cookies and similar
+                    <strong>• Cookies and Tracking:</strong> Information collected through cookies and similar
                     technologies
                   </li>
                   <li>
-                    <strong>Log Data:</strong> Server logs, error reports, and performance metrics
+                    <strong>• Log Data:</strong> Server logs, error reports, and performance metrics
                   </li>
                 </ul>
               </CardContent>
@@ -125,30 +125,37 @@ export default function PrivacyPolicyPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="prose prose-gray max-w-none">
-                <p>We use the collected information for the following purposes:</p>
+                <p>We use the collected information for the following purposes:</p><br />
 
                 <h3>Service Provision</h3>
                 <ul>
-                  <li>Provide, maintain, and improve our services</li>
-                  <li>Process transactions and deliver requested services</li>
-                  <li>Customize and personalize your experience</li>
-                  <li>Provide customer support and technical assistance</li>
-                </ul>
+                  <li>• Provide, maintain, and improve our services</li>
+                  <li>• Process transactions and deliver requested services</li>
+                  <li>• Customize and personalize your experience</li>
+                  <li>• Provide customer support and technical assistance</li>
+                </ul><br />
 
                 <h3>Communication</h3>
                 <ul>
-                  <li>Send service-related notifications and updates</li>
-                  <li>Respond to inquiries and provide customer support</li>
-                  <li>Send marketing communications (with your consent)</li>
-                  <li>Conduct surveys and gather feedback</li>
-                </ul>
+                  <li>• Send service-related notifications and updates</li>
+                  <li>• Respond to inquiries and provide customer support</li>
+                  <li>• Send marketing communications (with your consent)</li>
+                  <li>• Conduct surveys and gather feedback</li>
+                </ul><br />
 
                 <h3>Business Operations</h3>
                 <ul>
-                  <li>Analyze usage patterns and improve our services</li>
-                  <li>Conduct research and development</li>
-                  <li>Ensure security and prevent fraud</li>
-                  <li>Comply with legal obligations</li>
+                  <li>• Analyze usage patterns and improve our services</li>
+                  <li>• Conduct research and development</li>
+                  <li>• Ensure security and prevent fraud</li>
+                  <li>• Comply with legal obligations</li>
+                </ul><br />
+
+                <h3>Legal Obligations</h3>
+                <ul>
+                  <li>• Comply with applicable laws and regulations</li>
+                  <li>• Protect the rights and privacy of others</li>
+                  <li>• Prevent illegal activities or misuse of our services</li>
                 </ul>
               </CardContent>
             </Card>
@@ -165,30 +172,30 @@ export default function PrivacyPolicyPage() {
                 <p>
                   We do not sell, trade, or rent your personal information to third parties. We may share your
                   information in the following circumstances:
-                </p>
+                </p><br />
 
                 <h3>Service Providers</h3>
                 <p>We may share information with trusted third-party service providers who assist us in:</p>
                 <ul>
-                  <li>Cloud hosting and data storage</li>
-                  <li>Payment processing</li>
-                  <li>Email and communication services</li>
-                  <li>Analytics and performance monitoring</li>
-                  <li>Customer support tools</li>
-                </ul>
+                  <li>• Cloud hosting and data storage</li>
+                  <li>• Payment processing</li>
+                  <li>• Email and communication services</li>
+                  <li>• Analytics and performance monitoring</li>
+                  <li>• Customer support tools</li>
+                </ul><br />
 
                 <h3>Legal Requirements</h3>
                 <p>We may disclose information when required by law or to:</p>
                 <ul>
-                  <li>Comply with legal processes or government requests</li>
-                  <li>Protect our rights, property, or safety</li>
-                  <li>Prevent fraud or security threats</li>
-                  <li>Enforce our terms of service</li>
-                </ul>
+                  <li>• Comply with legal processes or government requests</li>
+                  <li>• Protect our rights, property, or safety</li>
+                  <li>• Prevent fraud or security threats</li>
+                  <li>• Enforce our terms of service</li>
+                </ul><br />
 
                 <h3>Business Transfers</h3>
                 <p>
-                  In the event of a merger, acquisition, or sale of assets, your information may be transferred as part
+                  • In the event of a merger, acquisition, or sale of assets, your information may be transferred as part
                   of the business transaction.
                 </p>
               </CardContent>
@@ -205,23 +212,23 @@ export default function PrivacyPolicyPage() {
               <CardContent className="prose prose-gray max-w-none">
                 <p>
                   We implement appropriate technical and organizational measures to protect your personal information:
-                </p>
+                </p><br />
 
                 <h3>Technical Safeguards</h3>
                 <ul>
-                  <li>Encryption of data in transit and at rest</li>
-                  <li>Secure server infrastructure and firewalls</li>
-                  <li>Regular security assessments and updates</li>
-                  <li>Access controls and authentication mechanisms</li>
-                </ul>
+                  <li>• Encryption of data in transit and at rest</li>
+                  <li>• Secure server infrastructure and firewalls</li>
+                  <li>• Regular security assessments and updates</li>
+                  <li>• Access controls and authentication mechanisms</li>
+                </ul><br />
 
                 <h3>Organizational Measures</h3>
                 <ul>
-                  <li>Employee training on data protection</li>
-                  <li>Confidentiality agreements with staff and contractors</li>
-                  <li>Regular security audits and compliance reviews</li>
-                  <li>Incident response and breach notification procedures</li>
-                </ul>
+                  <li>• Employee training on data protection</li>
+                  <li>• Confidentiality agreements with staff and contractors</li>
+                  <li>• Regular security audits and compliance reviews</li>
+                  <li>• Incident response and breach notification procedures</li>
+                </ul><br />
 
                 <p>
                   While we strive to protect your information, no method of transmission over the internet or electronic
@@ -242,32 +249,32 @@ export default function PrivacyPolicyPage() {
               <CardContent className="prose prose-gray max-w-none">
                 <p>
                   Depending on your location, you may have the following rights regarding your personal information:
-                </p>
+                </p><br />
 
                 <h3>Access and Portability</h3>
                 <ul>
-                  <li>Request access to your personal information</li>
-                  <li>Obtain a copy of your data in a portable format</li>
-                  <li>Request information about how your data is processed</li>
-                </ul>
+                  <li>• Request access to your personal information</li>
+                  <li>• Obtain a copy of your data in a portable format</li>
+                  <li>• Request information about how your data is processed</li>
+                </ul><br />
 
                 <h3>Correction and Updates</h3>
                 <ul>
-                  <li>Correct inaccurate or incomplete information</li>
-                  <li>Update your personal details and preferences</li>
-                  <li>Modify your communication preferences</li>
-                </ul>
+                  <li>• Correct inaccurate or incomplete information</li>
+                  <li>• Update your personal details and preferences</li>
+                  <li>• Modify your communication preferences</li>
+                </ul><br />
 
                 <h3>Deletion and Restriction</h3>
                 <ul>
-                  <li>Request deletion of your personal information</li>
-                  <li>Restrict processing of your data</li>
-                  <li>Object to certain types of processing</li>
-                </ul>
+                  <li>• Request deletion of your personal information</li>
+                  <li>• Restrict processing of your data</li>
+                  <li>• Object to certain types of processing</li>
+                </ul><br />
 
                 <h3>Exercising Your Rights</h3>
                 <p>
-                  To exercise any of these rights, please contact us using the information provided in the "Contact Us"
+                  • To exercise any of these rights, please contact us using the information provided in the "Contact Us"
                   section. We will respond to your request within the timeframe required by applicable law.
                 </p>
               </CardContent>
@@ -282,7 +289,7 @@ export default function PrivacyPolicyPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="prose prose-gray max-w-none">
-                <p>We use cookies and similar tracking technologies to enhance your experience on our website:</p>
+                <p>We use cookies and similar tracking technologies to enhance your experience on our website:</p><br />
 
                 <h3>Types of Cookies</h3>
                 <ul>
@@ -298,15 +305,15 @@ export default function PrivacyPolicyPage() {
                   <li>
                     <strong>Marketing Cookies:</strong> Used for targeted advertising and marketing
                   </li>
-                </ul>
+                </ul><br />
 
                 <h3>Managing Cookies</h3>
                 <p>
-                  You can control cookies through your browser settings or our cookie consent banner. Please note that
+                  • You can control cookies through your browser settings or our cookie consent banner. Please note that
                   disabling certain cookies may affect the functionality of our website.
                 </p>
 
-                <p>For more detailed information about our use of cookies, please refer to our Cookie Policy.</p>
+                <p>• For more detailed information about our use of cookies, please refer to our Cookie Policy.</p>
               </CardContent>
             </Card>
 
@@ -328,10 +335,10 @@ export default function PrivacyPolicyPage() {
                   as:
                 </p>
                 <ul>
-                  <li>Standard contractual clauses approved by regulatory authorities</li>
-                  <li>Adequacy decisions by relevant data protection authorities</li>
-                  <li>Certification schemes and codes of conduct</li>
-                  <li>Other legally recognized transfer mechanisms</li>
+                  <li>• Standard contractual clauses approved by regulatory authorities</li>
+                  <li>• Adequacy decisions by relevant data protection authorities</li>
+                  <li>• Certification schemes and codes of conduct</li>
+                  <li>• Other legally recognized transfer mechanisms</li>
                 </ul>
               </CardContent>
             </Card>
@@ -348,7 +355,7 @@ export default function PrivacyPolicyPage() {
                 <p>
                   We retain your personal information only for as long as necessary to fulfill the purposes outlined in
                   this policy, unless a longer retention period is required or permitted by law.
-                </p>
+                </p><br />
 
                 <h3>Retention Periods</h3>
                 <ul>

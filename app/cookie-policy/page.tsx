@@ -62,24 +62,24 @@ export default function CookiePolicyPage() {
                   Cookies are small text files that are stored on your device (computer, tablet, or mobile) when you
                   visit a website. They are widely used to make websites work more efficiently and to provide
                   information to website owners.
-                </p>
+                </p><br />
                 <p>
                   Cookies contain information about your browsing activity and preferences, which helps us improve your
                   experience on our website and provide personalized content and services.
-                </p>
+                </p><br />
                 <h3>Types of Cookies</h3>
                 <ul>
                   <li>
-                    <strong>Session Cookies:</strong> Temporary cookies that are deleted when you close your browser
+                    <strong>• Session Cookies:</strong> Temporary cookies that are deleted when you close your browser
                   </li>
                   <li>
-                    <strong>Persistent Cookies:</strong> Cookies that remain on your device for a specified period
+                    <strong>• Persistent Cookies:</strong> Cookies that remain on your device for a specified period
                   </li>
                   <li>
-                    <strong>First-Party Cookies:</strong> Cookies set by our website directly
+                    <strong>• First-Party Cookies:</strong> Cookies set by our website directly
                   </li>
                   <li>
-                    <strong>Third-Party Cookies:</strong> Cookies set by external services we use
+                    <strong>• Third-Party Cookies:</strong> Cookies set by external services we use
                   </li>
                 </ul>
               </CardContent>
@@ -94,38 +94,38 @@ export default function CookiePolicyPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="prose prose-gray max-w-none">
-                <p>We use cookies for various purposes to enhance your experience on our website:</p>
+                <p>We use cookies for various purposes to enhance your experience on our website:</p><br />
 
                 <h3>Essential Website Functionality</h3>
                 <ul>
-                  <li>Maintaining your session and login status</li>
-                  <li>Remembering your preferences and settings</li>
-                  <li>Ensuring website security and preventing fraud</li>
-                  <li>Enabling core website features and navigation</li>
-                </ul>
+                  <li>• Maintaining your session and login status</li>
+                  <li>• Remembering your preferences and settings</li>
+                  <li>• Ensuring website security and preventing fraud</li>
+                  <li>• Enabling core website features and navigation</li>
+                </ul><br />
 
                 <h3>Performance and Analytics</h3>
                 <ul>
-                  <li>Understanding how visitors use our website</li>
-                  <li>Analyzing website traffic and user behavior</li>
-                  <li>Identifying popular content and pages</li>
-                  <li>Improving website performance and user experience</li>
-                </ul>
+                  <li>• Understanding how visitors use our website</li>
+                  <li>• Analyzing website traffic and user behavior</li>
+                  <li>• Identifying popular content and pages</li>
+                  <li>• Improving website performance and user experience</li>
+                </ul><br />
 
                 <h3>Personalization</h3>
                 <ul>
-                  <li>Customizing content based on your interests</li>
-                  <li>Remembering your language and region preferences</li>
-                  <li>Providing relevant recommendations</li>
-                  <li>Tailoring our services to your needs</li>
-                </ul>
+                  <li>• Customizing content based on your interests</li>
+                  <li>• Remembering your language and region preferences</li>
+                  <li>• Providing relevant recommendations</li>
+                  <li>• Tailoring our services to your needs</li>
+                </ul><br />
 
                 <h3>Marketing and Advertising</h3>
                 <ul>
-                  <li>Delivering targeted advertisements</li>
-                  <li>Measuring advertising campaign effectiveness</li>
-                  <li>Preventing duplicate ad displays</li>
-                  <li>Understanding your interests for better targeting</li>
+                  <li>• Delivering targeted advertisements</li>
+                  <li>• Measuring advertising campaign effectiveness</li>
+                  <li>• Preventing duplicate ad displays</li>
+                  <li>• Understanding your interests for better targeting</li>
                 </ul>
               </CardContent>
             </Card>
@@ -147,11 +147,11 @@ export default function CookiePolicyPage() {
                 <div className="bg-gray-50 p-4 rounded-lg">
                   <h4 className="font-semibold mb-2">Examples:</h4>
                   <ul className="mb-0">
-                    <li>Session management cookies</li>
-                    <li>Authentication cookies</li>
-                    <li>Security cookies</li>
-                    <li>Load balancing cookies</li>
-                  </ul>
+                    <li>• Session management cookies</li>
+                    <li>• Authentication cookies</li>
+                    <li>• Security cookies</li>
+                    <li>• Load balancing cookies</li>
+                  </ul><br />
                 </div>
 
                 <h3>Performance Cookies</h3>
@@ -162,11 +162,11 @@ export default function CookiePolicyPage() {
                 <div className="bg-gray-50 p-4 rounded-lg">
                   <h4 className="font-semibold mb-2">Examples:</h4>
                   <ul className="mb-0">
-                    <li>Google Analytics cookies</li>
-                    <li>Page load time measurement</li>
-                    <li>Error tracking cookies</li>
-                    <li>A/B testing cookies</li>
-                  </ul>
+                    <li>• Google Analytics cookies</li>
+                    <li>• Page load time measurement</li>
+                    <li>• Error tracking cookies</li>
+                    <li>• A/B testing cookies</li>
+                  </ul><br />
                 </div>
 
                 <h3>Functional Cookies</h3>
@@ -177,11 +177,11 @@ export default function CookiePolicyPage() {
                 <div className="bg-gray-50 p-4 rounded-lg">
                   <h4 className="font-semibold mb-2">Examples:</h4>
                   <ul className="mb-0">
-                    <li>Language preference cookies</li>
-                    <li>Theme selection cookies</li>
-                    <li>Form data storage cookies</li>
-                    <li>User interface customization</li>
-                  </ul>
+                    <li>• Language preference cookies</li>
+                    <li>• Theme selection cookies</li>
+                    <li>• Form data storage cookies</li>
+                    <li>• User interface customization</li>
+                  </ul><br />
                 </div>
 
                 <h3>Targeting/Advertising Cookies</h3>
@@ -192,11 +192,11 @@ export default function CookiePolicyPage() {
                 <div className="bg-gray-50 p-4 rounded-lg">
                   <h4 className="font-semibold mb-2">Examples:</h4>
                   <ul className="mb-0">
-                    <li>Social media advertising pixels</li>
-                    <li>Retargeting cookies</li>
-                    <li>Interest-based advertising</li>
-                    <li>Campaign tracking cookies</li>
-                  </ul>
+                    <li>• Social media advertising pixels</li>
+                    <li>• Retargeting cookies</li>
+                    <li>• Interest-based advertising</li>
+                    <li>• Campaign tracking cookies</li>
+                  </ul><br />
                 </div>
               </CardContent>
             </Card>
@@ -309,25 +309,25 @@ export default function CookiePolicyPage() {
                 <p>
                   When you first visit our website, you'll see a cookie consent banner that allows you to accept all
                   cookies, reject non-essential cookies, or customize your preferences.
-                </p>
+                </p><br />
 
                 <h3>Changing Your Preferences</h3>
                 <p>You can change your cookie preferences at any time by:</p>
                 <ul>
-                  <li>Clicking on the cookie settings link in our website footer</li>
-                  <li>Using the cookie preference center when it appears</li>
-                  <li>Contacting us directly with your preferences</li>
-                </ul>
+                  <li>• Clicking on the cookie settings link in our website footer</li>
+                  <li>• Using the cookie preference center when it appears</li>
+                  <li>• Contacting us directly with your preferences</li>
+                </ul><br />
 
                 <h3>Browser Settings</h3>
                 <p>You can also control cookies through your browser settings. Most browsers allow you to:</p>
                 <ul>
-                  <li>View and delete cookies</li>
-                  <li>Block cookies from specific websites</li>
-                  <li>Block third-party cookies</li>
-                  <li>Clear all cookies when you close the browser</li>
-                  <li>Set up notifications when cookies are being set</li>
-                </ul>
+                  <li>• View and delete cookies</li>
+                  <li>• Block cookies from specific websites</li>
+                  <li>• Block third-party cookies</li>
+                  <li>• Clear all cookies when you close the browser</li>
+                  <li>• Set up notifications when cookies are being set</li>
+                </ul><br />
 
                 <h3>Browser-Specific Instructions</h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose">
@@ -352,11 +352,11 @@ export default function CookiePolicyPage() {
                 <h3>Impact of Disabling Cookies</h3>
                 <p>Please note that disabling certain cookies may affect the functionality of our website:</p>
                 <ul>
-                  <li>Some features may not work properly</li>
-                  <li>Your preferences may not be remembered</li>
-                  <li>You may need to re-enter information repeatedly</li>
-                  <li>Personalized content may not be available</li>
-                </ul>
+                  <li>• Some features may not work properly</li>
+                  <li>• Your preferences may not be remembered</li>
+                  <li>• You may need to re-enter information repeatedly</li>
+                  <li>• Personalized content may not be available</li>
+                </ul><br />
               </CardContent>
             </Card>
 
@@ -404,17 +404,17 @@ export default function CookiePolicyPage() {
                     </p>
                     <p className="text-sm">These cookies track your interests for advertising purposes.</p>
                   </div>
-                </div>
+                </div><br />
 
                 <h3>Automatic Expiration</h3>
                 <p>
-                  All cookies have expiration dates and will be automatically deleted when they expire. You can also
+                  • All cookies have expiration dates and will be automatically deleted when they expire. You can also
                   manually delete cookies at any time through your browser settings.
                 </p>
 
                 <h3>Cookie Refresh</h3>
                 <p>
-                  Some cookies may be refreshed or renewed when you visit our website again, extending their expiration
+                  • Some cookies may be refreshed or renewed when you visit our website again, extending their expiration
                   date. This helps maintain functionality and preferences across visits.
                 </p>
               </CardContent>
@@ -438,12 +438,12 @@ export default function CookiePolicyPage() {
                 <h3>Access and Control</h3>
                 <p>You have the right to:</p>
                 <ul>
-                  <li>Know what cookies are being set on your device</li>
-                  <li>Understand how cookies are being used</li>
-                  <li>Control which cookies are set</li>
-                  <li>Delete cookies from your device</li>
-                  <li>Opt out of cookie-based tracking</li>
-                </ul>
+                  <li>• Know what cookies are being set on your device</li>
+                  <li>• Understand how cookies are being used</li>
+                  <li>• Control which cookies are set</li>
+                  <li>• Delete cookies from your device</li>
+                  <li>• Opt out of cookie-based tracking</li>
+                </ul><br />
 
                 <h3>Opt-Out Options</h3>
                 <p>For specific types of tracking, you can opt out through:</p>
@@ -483,9 +483,9 @@ export default function CookiePolicyPage() {
                   </li>
                 </ul>
 
-                <h3>Do Not Track</h3>
+                <br /><h3>Do Not Track</h3>
                 <p>
-                  Some browsers have a "Do Not Track" feature that lets you tell websites that you do not want to have
+                  • Some browsers have a "Do Not Track" feature that lets you tell websites that you do not want to have
                   your online activities tracked. We currently do not respond to Do Not Track signals, but we respect
                   your cookie preferences as set through our consent banner.
                 </p>
@@ -505,26 +505,26 @@ export default function CookiePolicyPage() {
                 <p>
                   We may update this Cookie Policy from time to time to reflect changes in our practices, technology,
                   legal requirements, or other factors.
-                </p>
+                </p><br />
 
                 <h3>Notification of Changes</h3>
                 <p>When we make significant changes to this policy, we will:</p>
                 <ul>
-                  <li>Post the updated policy on our website</li>
-                  <li>Update the "Last updated" date at the top of this page</li>
-                  <li>Notify you through our website banner or email (for material changes)</li>
-                  <li>Request renewed consent if required by law</li>
-                </ul>
+                  <li>• Post the updated policy on our website</li>
+                  <li>• Update the "Last updated" date at the top of this page</li>
+                  <li>• Notify you through our website banner or email (for material changes)</li>
+                  <li>• Request renewed consent if required by law</li>
+                </ul><br />
 
                 <h3>Continued Use</h3>
                 <p>
-                  Your continued use of our website after any changes to this Cookie Policy constitutes your acceptance
+                  • Your continued use of our website after any changes to this Cookie Policy constitutes your acceptance
                   of the updated policy.
                 </p>
 
                 <h3>Review Regularly</h3>
                 <p>
-                  We encourage you to review this Cookie Policy periodically to stay informed about how we use cookies
+                  • We encourage you to review this Cookie Policy periodically to stay informed about how we use cookies
                   and how you can manage your preferences.
                 </p>
               </CardContent>
